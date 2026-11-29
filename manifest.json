@@ -1,0 +1,20 @@
+{
+  "audience": "developer",
+  "developer_declarations": 13,
+  "developer_files": [
+    "Source/MassBattleMinimap/Private/MassBattleMinimap.cpp",
+    "Source/MassBattleMinimap/Private/MassBattleMinimapRegion.cpp",
+    "Source/MassBattleMinimap/Public/MassBattleMinimapRegion.h"
+  ],
+  "index": "D:/UE5Project/Winyunq/Plugins/MassBattleMinimap/Documentation/Website/index.html",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "output": "D:/UE5Project/Winyunq/Plugins/MassBattleMinimap/Documentation/Website",
+  "path": "D:/UE5Project/Winyunq/Plugins/MassBattleMinimap/Documentation/Website/index.html",
+  "publication": "local",
+  "source_only": true,
+  "status": "generated",
+  "version": "1.0"
+}
